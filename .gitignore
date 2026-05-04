@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AI-DLC documentation (development artifacts, not part of the power)
+aidlc-docs/
+
+# Kiro workspace config
+.kiro/

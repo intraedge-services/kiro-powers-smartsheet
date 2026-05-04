@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "smartsheet": {
+      "url": "https://mcp.smartsheet.com",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${SMARTSHEET_API_TOKEN}"
+      },
+      "autoApprove": [
+        "get_sheet_summary",
+        "get_columns",
+        "search",
+        "get_sheet_version",
+        "list_workspaces",
+        "browse_workspace",
+        "browse_folder",
+        "list_reports",
+        "list_dashboards",
+        "list_attachments",
+        "list_row_attachments",
+        "list_discussion_attachments",
+        "list_sheet_discussions",
+        "list_row_discussions",
+        "get_attachment",
+        "get_discussion",
+        "get_dashboard",
+        "get_report",
+        "get_cell_history"
+      ]
+    }
+  }
+}
